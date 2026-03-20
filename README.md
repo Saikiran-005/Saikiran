@@ -106,3 +106,6 @@ B.Tech Computer Science (Data Science) student with hands-on experience in data 
 </a>
 
 </p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Saikiran-005&show_icons=true&theme=tokyonight" />
+</p>
